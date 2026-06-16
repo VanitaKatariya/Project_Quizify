@@ -1,0 +1,19 @@
+RewriteEngine On
+
+# Set the base for the project
+RewriteBase /Project_Quizify/
+
+# Redirect the root URL to Home/index.php
+RewriteRule ^$ Home/index.php [L]
+
+# Redirect /Admin/ to admin_Login.php
+RewriteRule ^Admin/?$ Admin/admin_Login.php [L]
+
+# Redirect /SignUp/ to create_username.php
+RewriteRule ^SignUp/?$ SignUp/create_username.php [L]
+
+# Redirect /Student/ to student_login.php
+RewriteRule ^Student/?$ Student/student_login.php [L]
+
+# Redirect /Teacher/ to teacher_login.php
+RewriteRule ^Teacher/?$ Teacher/teacher_login.php [L]
